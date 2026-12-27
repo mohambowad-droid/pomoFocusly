@@ -709,7 +709,7 @@ body:has(.task-box.show)::before {
 
 
 .addTask:hover{
-    background: red;
+    background: white;
     color: black;
 }
 
