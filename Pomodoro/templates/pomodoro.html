@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Using The Timer</title>
+    <link rel="stylesheet" href="/static/Pomo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="icon" type="image/png" href="/imgs/Logo.png">
+
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+
+        </div>
+
+    <div class="Rest_areas">
+        <ul>
+        <li><button class="mode-btn pomodoro active">Focus</button></li>
+       <li><button class="mode-btn short_break">Short Break</button></li>
+        <li><button class="mode-btn long_break">Long Break</button></li>
+        </ul>
+    </div>
+
+        <div class="timer">            
+                <div class="titleTask">
+        <div class="textTask">
+            What task will you be working on?
+        </div>
+
+        <i class="fa-solid fa-pen editTask"></i>
+    </div>
+
+    
+
+        <h1 class="Timer">25:00</h1>
+        
+
+        <button class="Start">Start</button>
+        <i class="fa-jelly-fill fa-solid fa-arrow-rotate-left Reset"></i>
+        </div>
+
+        
+
+    <div class="settings">
+        <span class="item Tasks">
+            <i class="fa-solid fa-list-check"></i>
+            Tasks
+        </span>
+
+        <span class="item Themes">
+            <i class="fa-solid fa-palette"></i>
+            Themes
+        </span>
+    </div>
+
+    <div class="task-box">
+    <div class="task-header">
+        <h3>Tasks <i class="fa-slab-press fa-regular fa-clipboard iconTask"></i></h3>
+        <p class="">Write down your tasks and focus on completing them.</p>
+        <i class="fa-solid fa-xmark closeTask"></i>
+    </div>
+
+    <input type="text" placeholder="What task will you be working on?" class="inputTask">
+
+    <p class="maximumlimit">Unfortunately, you cannot exceed the 25-character limit.</p>
+
+    <button class="addTask">
+       <i class="fa-solid fa-plus"></i> Add
+    </button>
+</div>
+
+
+    <div class="theme-panel" id="themePanel">
+        <h3><span class="close"><i class="fa-solid fa-xmark"></i></span>Themes</h3>
+        <hr>
+        <p class="aboutBGS">Choose the background you feel comfortable with the old background will be replaced by the one you selected enjoy using the timer!</p>
+
+        <div class="theme-colors">
+            <div class="parentColor"><button class="theme-color" id="Sunset"></button></div>
+            <div class="parentColor"><button class="theme-color" id="GoldenGlow"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Tropical"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Dream"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Silver"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Pastel"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Royal"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Nature"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Aurora"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Galaxy"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Black"></button></div>
+            <div class="parentColor"><button class="theme-color" id="WhiteRosy"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Orange"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Red"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Normal"></button></div>
+            <div class="parentColor"><button class="theme-color" id="White"></button></div>
+            <div class="parentColor"><button class="theme-color" id="GreenWBlack"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Green"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Blue"></button></div>
+            <div class="parentColor"><button class="theme-color" id="NeonObsession"></button></div>
+            <div class="parentColor"><button class="theme-color" id="CyberOcean"></button></div>
+            <div class="parentColor"><button class="theme-color" id="InfernoLuxe"></button></div>
+            <div class="parentColor"><button class="theme-color" id="RoyalAmethyst"></button></div>
+            <div class="parentColor"><button class="theme-color" id="ToxicEmerald"></button></div>
+            <div class="parentColor"><button class="theme-color" id="Dreamwave"></button></div>
+            <div class="parentColor"><button class="theme-color" id="IcePhantom"></button></div>
+            <div class="parentColor"><button class="theme-color" id="GoldenMirage"></button></div>
+            <div class="parentColor"><button class="theme-color" id="OrangeGradient"></button></div>
+        </div>
+    </div>
+    </div>
+
+
+    <div class="edit-overlay">
+        <div class="EditMyTask">
+            <h3>Edit Task</h3>
+            <i class="fa-solid fa-xmark closeBoxEdit"></i>
+
+            <input type="text" class="MyInput">
+            <p class="edit-limit-message">Unfortunately, you cannot exceed the 25-character limit.</p>
+
+            <button class="btnSave">Save</button>
+            <button class="btnCancel">Cancel</button>
+        </div>
+    </div>
+
+    <audio id="sessionSound"
+       src="/Sounds/audio session.wav"
+       preload="auto"></audio>
+
+    <footer>
+        <h4></h4>
+    </footer>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
