@@ -700,7 +700,7 @@ body:has(.task-box.show)::before {
     border-radius: 25px;
     background: #1b1a1a;
     color: #ffffff;
-    border: 1px solid #868585dc ;
+    border: 1px solid #1f1f1fb7;
     cursor: pointer;
     font-weight: bold;
     font-size: 17px;
