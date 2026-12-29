@@ -995,7 +995,6 @@ body:has(.task-box.show)::before {
 
     .parentColor{
         border-radius: 20px;
-        margin-left: -55px;
         width: 180px;
     }
 
