@@ -977,15 +977,15 @@ body:has(.task-box.show)::before {
 
 @media (max-width: 600px){
     .mode-btn{
-        padding: 4px 17px;
-        font-size: 16px;
+        padding: 5px 15px;
+        font-size: 14px;
         }
     .timer h1{
         font-size: 110px;
     }
 
     .textTask{
-        font-size: 25px;
+        font-size: 23px;
     }
 
     .theme-panel{
@@ -996,7 +996,7 @@ body:has(.task-box.show)::before {
     .parentColor{
         border-radius: 20px;
         margin-left: -55px;
-        width: 220px;
+        width: 180px;
     }
 
     .theme-color{
