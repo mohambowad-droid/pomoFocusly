@@ -975,7 +975,10 @@ body:has(.task-box.show)::before {
 }
 
 
-.Rest_areas {
+@media (max-width: 600px) {
+
+    /* Mode Buttons */
+    .Rest_areas {
         display: flex;
         justify-content: center;
         align-items: center;
