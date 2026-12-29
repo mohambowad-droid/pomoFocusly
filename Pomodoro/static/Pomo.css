@@ -975,71 +975,34 @@ body:has(.task-box.show)::before {
 }
 
 
-@media (max-width: 600px) {
-
-    /* Mode Buttons */
-    .Rest_areas {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        gap: 8px;
-        flex-wrap: wrap;
-    }
-
-    .mode-btn {
-        flex: 1;
-        min-width: 0;
-        padding: 10px 8px;
+@media (max-width: 600px){
+    .mode-btn{
+        padding: 5px 15px;
         font-size: 13px;
-        border-radius: 10px;
-        white-space: nowrap;
-    }
-
-    /* Theme Panel */
-    .theme-panel {
-        position: fixed;
-        top: 0;
-        right: 0;
-        width: min(360px, 100%);
-        height: 100dvh;
-        box-sizing: border-box;
-        padding: 25px 18px;
-        overflow-y: auto;
-        background: #0e0e0e;
-        z-index: 1000;
-    }
-
-    /* Theme Colors Container */
-    .theme-colors {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 15px;
-        width: 100%;
-    }
-
-    .parentColor {
-        width: 100%;
-        margin-left: 0;
-        box-sizing: border-box;
-    }
-
-    .theme-color {
-        width: 100%;
-        height: 85px;
-        box-sizing: border-box;
-        border-radius: 15px;
-    }
-
-    /* Other Elements */
-    .timer h1 {
+        }
+    .timer h1{
         font-size: 110px;
     }
 
-    .textTask {
+    .textTask{
         font-size: 19px;
     }
 
-    .task-box {
-        background: #151414e0;
+    .theme-panel{
+        width: 90%;
+    background:#0e0e0ed5;
     }
-}
+
+    .parentColor{
+        border-radius: 20px;
+        margin-left:-100px;
+        width: 100px;
+    }
+
+    .theme-color{
+        border-radius: 20px;
+        width: 210px;
+    }
+    .task-box{
+    background: #151414e0;
+    }
