@@ -978,7 +978,7 @@ body:has(.task-box.show)::before {
 @media (max-width: 600px){
     .mode-btn{
         padding: 4px 14px;
-        font-size: 18px;
+        font-size: 15px;
         }
     .timer h1{
         font-size: 110px;
