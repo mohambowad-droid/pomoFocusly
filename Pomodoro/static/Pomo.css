@@ -975,33 +975,44 @@ body:has(.task-box.show)::before {
 }
 
 
-@media (max-width: 600px){
+
+@media (max-width: 600px) and (max-width: 650px){
     .mode-btn{
-        padding: 5px 15px;
-        font-size: 13px;
+        padding: 7px 15px;
+        font-size: 14px;
+        font-weight: bold;
         }
     .timer h1{
-        font-size: 110px;
+        font-size: 115px;
+    }
+    .Start{
+        font-weight: bold;
     }
 
     .textTask{
-        font-size: 19px;
+        font-size: 20px;
     }
 
     .theme-panel{
-        width: 90%;
-    background:#0e0e0ed5;
+        width: 100%;
+        background:#0e0e0ed5;
     }
 
     .parentColor{
         border-radius: 20px;
-        width: 100px;
+        margin-left: -60px;
+        width: 162px;
+    }
+    .theme-colors{
+        column-gap: 0;
+        row-gap: 5px;
     }
 
     .theme-color{
         border-radius: 20px;
-        width: 210px;
+        width: 150px;
     }
     .task-box{
     background: #151414e0;
     }
+}
